@@ -1,6 +1,8 @@
 class Stack:
     """стек"""
+
     def __init__(self):
+        """создание пустого стека"""
         self.data = []
 
     def push(self, item):
